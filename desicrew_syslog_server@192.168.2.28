@@ -1,0 +1,15 @@
+# Check-WindowsUpdate.ps1
+# Script to check if a specific Windows Update is installed
+
+$KBID = "KB5063878"
+
+Write-Host "Checking if update $KBID is installed..." -ForegroundColor Cyan
+
+$update = Get-HotFix -Id $KBID -ErrorAction SilentlyContinue
+
+if ($update) {
+    Write-Host "✅ Update $KBID is installed." -ForegroundColor Green
+    Write-Host "Installed On: $($update.InstalledOn)"
+} else {
+    Write-Host "❌ Update $KBID is NOT installed." -ForegroundColor Red
+}

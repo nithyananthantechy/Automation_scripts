@@ -1,0 +1,24 @@
+QUICK COMMAND REFERENCE
+=======================
+
+PASSWORD TOOLS:
+  ./src/cli/main.sh security passwords check 'password'
+  ./src/cli/main.sh security passwords generate 16
+
+SECURITY SCANNING:
+  ./src/cli/main.sh security quick
+  ./src/cli/main.sh security integrity create-baseline
+
+NETWORK TOOLS:
+  ./src/cli/main.sh network ports IP 22,80,443
+  ./src/cli/main.sh network info
+
+MONITORING:
+  ./src/cli/main.sh monitor system start
+  ./src/cli/main.sh monitor system stats
+
+PENETRATION TESTING:
+  ./src/cli/main.sh security pentest check-tools
+  ./src/cli/main.sh security pentest generate-wordlist target
+
+Get full help: ./src/cli/main.sh --help

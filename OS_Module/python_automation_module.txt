@@ -1,0 +1,77 @@
+🖥️ System / OS Automation
+
+os → file, directory, environment operations
+
+shutil → file copy/move/delete
+
+subprocess → run shell/terminal commands
+
+psutil → monitor CPU, memory, disk, network
+
+pathlib → modern file/directory handling
+
+🌐 Web Automation
+
+Selenium → automate browsers (Chrome, Firefox)
+
+Playwright → modern browser automation (faster than Selenium)
+
+Requests → make HTTP calls (APIs, websites)
+
+BeautifulSoup / lxml → scrape web pages
+
+Scrapy → advanced web scraping framework
+
+🧪 Testing & CI/CD Automation
+
+unittest / pytest → automate tests
+
+tox → test across multiple environments
+
+GitPython → automate Git workflows
+
+🗂️ Office / File Automation
+
+openpyxl → automate Excel files (.xlsx)
+
+python-docx → automate Word documents
+
+PyPDF2 / pdfplumber → automate PDF reading/writing
+
+pandas → process CSV, Excel, and structured data
+
+💬 Messaging / Communication Automation
+
+smtplib → send emails
+
+imaplib → read emails
+
+twilio → send SMS or calls
+
+slack_sdk → automate Slack messages
+
+🖱️ GUI / Desktop Automation
+
+pyautogui → simulate mouse and keyboard
+
+keyboard / mouse → keyboard/mouse control
+
+pywinauto → Windows GUI automation
+
+🐳 DevOps / Cloud / Containers
+
+docker-py → manage Docker containers
+
+boto3 → automate AWS
+
+paramiko → SSH into servers, automate Linux commands
+
+fabric → deploy/execute commands remotely
+
+🤖 AI / Workflow Automation
+
+Airflow / Prefect → workflow orchestration
+
+LangChain → AI workflow automation
+
+RPA Framework → Robotic Process Automation (with Python)

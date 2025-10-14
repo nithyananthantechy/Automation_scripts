@@ -1,0 +1,18 @@
+option batch abort
+option confirm off
+
+# Parameter from .bat is available as !1
+lcd !1
+
+open sftp://aiops_app_server:YOUR_PASSWORD@103.192.65.59:2222
+
+# Download main folders
+get -r /var
+get -r /opt
+get -r /home
+
+# Download the rest except excluded system folders
+get -r / --exclude /dev/* --exclude /proc/* --exclude /sys/* --exclude /tmp/* --exclude /run/* --exclude /mnt/* --exclude /media/* --exclude /lost+found
+
+close
+exit

@@ -1,0 +1,37 @@
+    DC-TN-3D-RD-017_192.168.2.117
+
+    (Inactive) DC-TN-3D-RL-091_192.168.2.191 : Last Discovered Time : 09/09/2025 16:58:05
+    (Inactive) DC-TN-3D-RD-046_192.168.2.237 :  Last Discovered Time : 05/09/2025 16:15:22
+    DC-TN-3D-RL-177_192.168.7.177
+    (Inactive) DC-TN-3D-RL-179_192.168.7.179 : Last Discovered Time : 09/09/2025 18:03:45
+    (Inactive) DC-TN-3D-RD-217_192.168.2.220 : Last Discovered Time : 08/09/2025 12:20:18
+    DC-TN-3D-RD-230_192.168.2.232
+    DC-TN-3D-RL-070_192.168.80.35
+    DC-TN-3D-D-59_192.168.3.75
+    (Inactive) DC-TN-3D-RD-035_192.168.2.135 : Last Discovered Time : 12/09/2025 12:08:40
+    DC-TN-3D-RD-058_192.168.2.158
+    (Inactive) DC-TN-3D-RD-083_192.168.2.183 : Last Discovered Time : 08/09/2025 12:20:57
+    (Inactive) DC-TN-3D-RL-050_192.168.7.121 : Last Discovered Time : 16/09/2025 15:57:09
+    (Inactive) DC-TN-3D-RD-046_192.168.2.237 : Last Discovered Time : 05/09/2025 16:15:22
+
+
+unit - 1 machines :
+DC-TN-3D-RD-046_192.168.2.237 -  done
+DC-TN-3D-D-59_192.168.3.75:
+Through manually patch has been pushed not aiops - done 
+DC-TN-3D-RD-217_192.168.2.220 - done
+DC-TN-3D-RD-230_192.168.2.232 done 
+
+unit - 2 machines :
+DC-TN-3D-RD-017_192.168.2.117 - isuue - need reinstall os.
+DC-TN-3D-RL-091_192.168.2.191 - missing 
+DC-TN-3D-RL-177_192.168.7.177 - missing - inprogress - done
+DC-TN-3D-RL-050_192.168.7.121 - done
+DC-TN-3D-RD-083_192.168.2.183 - done
+DC-TN-3D-RD-035_192.168.2.135 - done
+DC-TN-3D-RL-179_192.168.7.179 - 
+
+work from home machines:
+DC-TN-3D-RL-070_192.168.80.35 - done 
+
+

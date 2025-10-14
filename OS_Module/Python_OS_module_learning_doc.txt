@@ -1,0 +1,169 @@
+os.chdir:
+this function is used to change the dir form one dir another dir
+os.mkdir:
+this function used to make new dir
+os.getcwd:
+this function used to print the current dir
+os.rmdir:
+this function use remove the dir
+os.chflags:
+used set flags for the file.
+file flag type:
+stat.UF_NODUMP - Do not dump the file
+stat.UF_IMMUTABLE - File may not be changed(read-only)
+stat.UF_APPEND - File may only be appended to
+stat.UF_OPAQUE - Directory is opaque, view through a union stack
+stat.UF_NOUNLINK - The file may not be renamed or deleted
+stat.UF_COMPRESSED - The file is stored compressed (Mac OS X 10.6+)
+stat.UF_HIDDEN - The file should not be displayed in a GUI (Mac OS X 10.5+)
+stat.SF_ARCHIVED - The file may be archived
+stat.SF_IMMUTABLE - The file may not be changed
+stat.SF_APPEND - The file may only be appended to
+stat.SF_NOUNLINK - The file may not be renamed or deleted
+stat.SF_SNAPSHOT - The file is a snapshot file
+
+os.chmod:
+this function is used to change the mod of the path to the numeric mode.
+Required. One or more stat module constants which might be in combination (bitwise OR),
+stat.S_ISUID - Set user ID on execution
+stat.S_ISGID - Set group ID on execution
+stat.S_ENFMT - Record locking enforced
+stat.S_ISVTX - Save text image after execution
+stat.S_IREAD - Read by owner
+stat.S_IWRITE - Write by owner
+stat.S_IEXEC - Execute by owner
+stat.S_IRWXU - Read, write, and execute by owner
+stat.S_IRUSR - Read by owner
+stat.S_IWUSR - Write by owner
+stat.S_IXUSR - Execute by owner
+stat.S_IRWXG - Read, write, and execute by group
+stat.S_IRGRP - Read by group
+stat.S_IWGRP - Write by group
+stat.S_IXGRP - Execute by group
+stat.S_IRWXO - Read, write, and execute by others
+stat.S_IROTH - Read by others
+stat.S_IWOTH - Write by others
+stat.S_IXOTH - Execute by others
+os.chown:
+this method changes the owner and group id of a specified path to the specified numeric owner id and group id.
+os.chroot:
+method changes the root directory of the current process to a specified path.
+os.close:
+
+method closes the specified file descriptor.
+--------------------------------------------------------------
+| Flag          | Meaning                                    |
+| ------------- | ------------------------------------------ |
+| `os.O_CREAT`  | Create the file if it does not exist.      |
+| `os.O_WRONLY` | Open for writing only (no reading).        |
+| `os.O_RDONLY` | Open for reading only (no writing).        |
+| `os.O_RDWR`   | Open for both reading and writing.         |
+| `os.O_APPEND` | Append data at the end of the file.        |
+| `os.O_TRUNC`  | Truncate (empty) the file when opened.     |
+| `os.O_EXCL`   | Fail if file exists (used with `O_CREAT`). |
+--------------------------------------------------------------
+os.closerange:
+The os.closerange() method closes all file descriptors from fd_low (inclusive) to fd_high (exclusive). 
+Any error occurred while closing any of the file descriptor is ignored.
+os.cpu_count():
+The os.cpu_count() method returns the number of CPUs present in the system.
+os.getlogin():
+The os.getlogin() method returns the name of the user logged in to the terminal.
+
+-------------------------------------------------------------------------------------------------------------------
+| Function                          | Platform             | Description                                          |
+| --------------------------------- | -------------------- | ---------------------------------------------------- |
+| `os.mknod()`                      | Unix                 | Create a filesystem node (special file).             |
+| `os.nice()`                       | Unix                 | Set program’s priority.                              |
+| `os.open()`                       | Unix/Windows         | Open a file descriptor.                              |
+| `os.openpty()`                    | Unix                 | Open a new pseudo-terminal pair.                     |
+| `os.pathconf()`                   | Unix                 | Return system configuration for a file.              |
+| `os.pipe()`                       | Unix/Windows         | Create a unidirectional pipe.                        |
+| `os.pipe2()`                      | Unix                 | Create a pipe with flags.                            |
+| `os.plock()`                      | Unix (some)          | Lock program into memory.                            |
+| `os.popen()`                      | Unix/Windows         | Open a pipe to or from a command.                    |
+| `os.posix_fadvise()`              | Unix (Linux)         | Advise kernel on file access patterns.               |
+| `os.posix_fallocate()`            | Unix (Linux)         | Ensure space is allocated for a file.                |
+| `os.posix_spawn()`                | Unix (POSIX)         | Spawn a new process.                                 |
+| `os.posix_spawnp()`               | Unix (POSIX)         | Like `posix_spawn`, but with PATH search.            |
+| `os.pread()`                      | Unix                 | Read from a file descriptor at a given offset.       |
+| `os.preadv()`                     | Unix                 | Scatter read from a file descriptor.                 |
+| `os.putenv()`                     | Unix/Windows         | Change or add an environment variable.               |
+| `os.pwrite()`                     | Unix                 | Write to a file descriptor at a given offset.        |
+| `os.pwritev()`                    | Unix                 | Scatter write to a file descriptor.                  |
+| `os.read()`                       | Unix/Windows         | Read from a file descriptor.                         |
+| `os.readlink()`                   | Unix                 | Return a symbolic link’s target.                     |
+| `os.readv()`                      | Unix                 | Vectorized read.                                     |
+| `os.register_at_fork()`           | Unix                 | Register fork handlers.                              |
+| `os.remove()`                     | Unix/Windows         | Remove (delete) a file.                              |
+| `os.removedirs()`                 | Unix/Windows         | Remove directories recursively.                      |
+| `os.removexattr()`                | Unix (Linux)         | Remove extended file attribute.                      |
+| `os.rename()`                     | Unix/Windows         | Rename a file or directory.                          |
+| `os.renames()`                    | Unix/Windows         | Recursive renaming.                                  |
+| `os.replace()`                    | Unix/Windows         | Rename a file, replacing target if exists.           |
+| `os.rmdir()`                      | Unix/Windows         | Remove a directory.                                  |
+| `os.scandir()`                    | Unix/Windows         | Return an iterator of directory entries.             |
+| `os.sched_*()`                    | Unix                 | Process scheduling functions.                        |
+| `os.sendfile()`                   | Unix/Windows (3.8+)  | Efficiently copy data between file descriptors.      |
+| `os.set_blocking()`               | Unix/Windows         | Set blocking/non-blocking mode of a file descriptor. |
+| `os.set_handle_inheritable()`     | Windows              | Change inheritable flag of a handle.                 |
+| `os.set_inheritable()`            | Unix/Windows         | Change inheritable flag of a file descriptor.        |
+| `os.seteuid()`/`os.setegid()`     | Unix                 | Set effective user/group ID.                         |
+| `os.setuid()`/`os.setgid()`       | Unix                 | Set user/group ID.                                   |
+| `os.setgroups()`                  | Unix                 | Set groups of the process.                           |
+| `os.setpgid()`                    | Unix                 | Set process group ID.                                |
+| `os.setpriority()`                | Unix (BSD/Linux)     | Set process priority.                                |
+| `os.setregid()`/`os.setreuid()`   | Unix                 | Set real and effective user/group IDs.               |
+| `os.setresuid()`/`os.setresgid()` | Unix                 | Set real, effective, and saved user/group IDs.       |
+| `os.setsid()`                     | Unix                 | Create a new session and set process group ID.       |
+| `os.setxattr()`                   | Unix (Linux)         | Set extended file attribute.                         |
+| `os.spawn*()`                     | Unix/Windows         | Spawn new processes (various variants).              |
+| `os.startfile()`                  | Windows              | Start a file with its associated application.        |
+| `os.stat()`                       | Unix/Windows         | Get status of a file.                                |
+| `os.statvfs()`                    | Unix                 | Get filesystem status.                               |
+| `os.strerror()`                   | Unix/Windows         | Return the string error message.                     |
+| `os.symlink()`                    | Unix/Windows (admin) | Create a symbolic link.                              |
+| `os.sync()`                       | Unix                 | Flush filesystem buffers.                            |
+| `os.sysconf()`                    | Unix                 | Return system configuration info.                    |
+| `os.system()`                     | Unix/Windows         | Execute a shell command.                             |
+| `os.tcgetpgrp()`/`os.tcsetpgrp()` | Unix                 | Get/Set terminal controlling process group.          |
+| `os.times()`                      | Unix/Windows         | Return process times.                                |
+| `os.truncate()`                   | Unix/Windows         | Truncate a file to a specified length.               |
+| `os.ttyname()`                    | Unix                 | Return terminal device name.                         |
+| `os.umask()`                      | Unix                 | Set file mode creation mask.                         |
+| `os.uname()`                      | Unix                 | Return system information.                           |
+| `os.unlink()`                     | Unix/Windows         | Remove (delete) a file.                              |
+| `os.unsetenv()`                   | Unix/Windows         | Remove an environment variable.                      |
+| `os.urandom()`                    | Unix/Windows         | Return random bytes.                                 |
+| `os.utime()`                      | Unix/Windows         | Update file timestamps.                              |
+| `os.wait*()`                      | Unix                 | Wait for child process(es).                          |
+| `os.walk()`                       | Unix/Windows         | Generate the file names in a directory tree.         |
+| `os.write()`                      | Unix/Windows         | Write to a file descriptor.                          |
+| `os.writev()`                     | Unix                 | Vectorized write.                                    |
+-------------------------------------------------------------------------------------------------------------------
+
+
+-------------------------------------------------------------------------------------------------------
+| Attribute / Constant          | Description                                                         |
+| ----------------------------- | ------------------------------------------------------------------- |
+| `os.altsep`                   | Alternate path separator (if any).                                  |
+| `os.confstr_names`            | Dictionary of names and integer values accepted by `os.confstr()`.  |
+| `os.curdir`                   | String representing the current directory (`"."`).                  |
+| `os.defpath`                  | Default search path for executables.                                |
+| `os.devnull`                  | Path of the null device (e.g., `"/dev/null"` or `"NUL"`).           |
+| `os.environ`                  | Mapping of environment variables (string keys/values).              |
+| `os.environb`                 | Mapping of environment variables (bytes keys/values).               |
+| `os.extsep`                   | Extension separator (`"."`).                                        |
+| `os.linesep`                  | String used to separate lines (e.g., `"\n"`).                       |
+| `os.name`                     | Name of the OS-dependent module imported (e.g., `"posix"`, `"nt"`). |
+| `os.pardir`                   | String representing the parent directory (`".."`).                  |
+| `os.pathconf_names`           | Dictionary of names accepted by `os.pathconf()`.                    |
+| `os.pathsep`                  | String separating search path components (e.g., `":"` or `";"`).    |
+| `os.sep`                      | Path separator (`"/"` or `"\\"`).                                   |
+| `os.supports_bytes_environ`   | Whether `os.environb` is available.                                 |
+| `os.supports_dir_fd`          | Set of functions accepting a `dir_fd` parameter.                    |
+| `os.supports_effective_ids`   | Set of functions supporting effective IDs.                          |
+| `os.supports_fd`              | Set of functions accepting a file descriptor argument.              |
+| `os.supports_follow_symlinks` | Set of functions supporting `follow_symlinks` parameter.            |
+| `os.sysconf_names`            | Dictionary of names accepted by `os.sysconf()`.                     |
+-------------------------------------------------------------------------------------------------------

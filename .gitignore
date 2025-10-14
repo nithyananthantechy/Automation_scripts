@@ -1,0 +1,43 @@
+# Log files
+logs/
+*.log
+
+# Backup files
+backups/
+*.bak
+*.tar.gz
+
+# Cache and temporary files
+cache/
+var/
+*.tmp
+*.temp
+
+# System files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Sensitive data
+.env
+*.key
+*.pem
+
+# Test files
+sample.log
+test_wordlist.txt
+wordlist.txt
+
+# Analysis reports
+log_analysis_*.txt
+security-report-*.txt
+
+# Runtime data
+pidfiles/
+*.pid
+
+# Large files
+*.zip
